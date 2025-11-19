@@ -1,0 +1,60 @@
+# OS
+.DS_Store
+Thumbs.db
+
+/Java / Gradle
+# ignore gradle caches anywhere
+**/.gradle/
+**/.gradle
+/.gradle/
+/build/
+/bin/
+/out/
+**/build/
+**/bin/
+**/out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle wrapper jar should be kept but caches can be ignored
+/.gradle/
+/.gradle
+/.gradle-cache
+
+# IDEA
+/.idea/
+*.iml
+*.iws
+
+# VS Code
+/.vscode/
+
+# Eclipse
+.settings/
+*.classpath
+*.project
+
+# CMake and build artifacts
+/CMakeFiles/
+/CMakeCache.txt
+/Makefile
+/cmake_install.cmake
+/CTestTestfile.cmake
+/DartConfiguration.tcl
+/Testing/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Node/npm artifacts (if present)
+/node_modules/
+npm-debug.log
+
+# Logs
+*.log
+
+# OS generated folders
+Icon

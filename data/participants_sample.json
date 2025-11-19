@@ -1,0 +1,16 @@
+[
+  {
+    "id": "FER-55",
+    "car": { "id": "FER-55", "straight": 0.96, "highCorner": 0.88, "lowCorner": 0.85 },
+    "driver": { "name": "Carlos Sainz", "skill": 0.91, "favoriteTrack": "Monza" },
+    "strategy": { "plannedPitLaps": [18,36], "plannedCompounds": ["Medium","Soft"], "paceMode": "Aggressive", "reactToSafetyCar": true },
+    "tyre": { "compound": "Soft", "degradationPerLap": 0.0125 }
+  },
+  {
+    "id": "MER-44",
+    "car": { "id": "MER-44", "straight": 0.94, "highCorner": 0.90, "lowCorner": 0.84 },
+    "driver": { "name": "Lewis Hamilton", "skill": 0.95, "favoriteTrack": "Silverstone" },
+    "strategy": { "plannedPitLaps": [20,38], "plannedCompounds": ["Medium","Soft"], "paceMode": "Normal", "reactToSafetyCar": true },
+    "tyre": { "compound": "Soft", "degradationPerLap": 0.0128 }
+  }
+]

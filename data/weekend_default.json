@@ -1,0 +1,87 @@
+{
+  "track": {
+    "name": "Monza",
+    "baseLapTimeSec": 80.2,
+    "straightFactor": 1.05,
+    "highCornerFactor": 0.42,
+    "lowCornerFactor": 0.33,
+    "tyreStressFactor": 0.78
+  },
+  "race": {
+    "laps": 53
+  },
+  "participants": [
+    {
+      "id": "FER-55",
+      "car": {
+        "id": "FER-55",
+        "straight": 0.96,
+        "highCorner": 0.88,
+        "lowCorner": 0.85
+      },
+      "driver": {
+        "name": "Carlos Sainz",
+        "skill": 0.91,
+        "favoriteTrack": "Monza"
+      },
+      "strategy": {
+        "plannedPitLaps": [18, 36],
+        "plannedCompounds": ["Medium", "Soft"],
+        "paceMode": "Aggressive",
+        "reactToSafetyCar": true
+      },
+      "tyre": {
+        "compound": "Soft",
+        "degradationPerLap": 0.0125
+      }
+    },
+    {
+      "id": "MER-44",
+      "car": {
+        "id": "MER-44",
+        "straight": 0.94,
+        "highCorner": 0.90,
+        "lowCorner": 0.84
+      },
+      "driver": {
+        "name": "Lewis Hamilton",
+        "skill": 0.95,
+        "favoriteTrack": "Silverstone"
+      },
+      "strategy": {
+        "plannedPitLaps": [20, 38],
+        "plannedCompounds": ["Medium", "Soft"],
+        "paceMode": "Normal",
+        "reactToSafetyCar": true
+      },
+      "tyre": {
+        "compound": "Soft",
+        "degradationPerLap": 0.0128
+      }
+    },
+    {
+      "id": "RED-11",
+      "car": {
+        "id": "RED-11",
+        "straight": 0.97,
+        "highCorner": 0.92,
+        "lowCorner": 0.86
+      },
+      "driver": {
+        "name": "Sergio Perez",
+        "skill": 0.92,
+        "favoriteTrack": "Baku"
+      },
+      "strategy": {
+        "plannedPitLaps": [17, 35],
+        "plannedCompounds": ["Medium", "Soft"],
+        "paceMode": "Aggressive",
+        "reactToSafetyCar": true
+      },
+      "tyre": {
+        "compound": "Soft",
+        "degradationPerLap": 0.0122
+      }
+    }
+  ]
+}

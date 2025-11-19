@@ -1,0 +1,5 @@
+[
+  { "name": "Carlos Sainz", "skill": 0.91, "favoriteTrack": "Monza" },
+  { "name": "Lewis Hamilton", "skill": 0.95, "favoriteTrack": "Silverstone" },
+  { "name": "Sergio Perez", "skill": 0.92, "favoriteTrack": "Baku" }
+]

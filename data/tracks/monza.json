@@ -1,0 +1,8 @@
+{
+  "name": "Monza",
+  "baseLapTimeSec": 80.0,
+  "straightFactor": 1.0,
+  "highCornerFactor": 0.4,
+  "lowCornerFactor": 0.3,
+  "tyreStressFactor": 0.8
+}
