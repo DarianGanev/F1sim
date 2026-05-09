@@ -20,7 +20,6 @@ This repository contains the initial scaffolding for a C++17 console application
 ### Prerequisites
 - C++17 capable compiler (MSVC 2022, clang 14+, or GCC 11+)
 - CMake 3.20+
-- Git (recommended)
 
 ### Configure & Build
 
@@ -46,14 +45,3 @@ The simulator loads `data/weekend_default.json` by default. Supply a custom conf
 ```powershell
 ./build/src/f1sim_app.exe -c data/monaco.json -s 12345
 ```
-
-(Adjust executable paths for your generator/OS.)
-
-## Next Steps
-- Flesh out the MVP functionality: practice, qualifying, race, pit logic, JSON persistence.
-- Add deterministic data files under `data/`.
-- Expand unit tests to cover lap-time calculation, pit behaviour, and leaderboard ordering.
-- Wire up GitHub Actions CI once the repository is published.
-
-## License
-TBD (choose a license before publishing).
